@@ -8,7 +8,7 @@
       <txdName>amarokpm</txdName>
       <handlingId>amarokpm</handlingId>
       <gameName>amarokpm</gameName>
-      <vehicleMakeName>AGS Amaruka 2019</vehicleMakeName>
+      <vehicleMakeName>Amaruka 2019</vehicleMakeName>
       <expressionDictName>null</expressionDictName>
       <expressionName>null</expressionName>
       <animConvRoofDictName>null</animConvRoofDictName>
@@ -130,10 +130,10 @@
   <txdRelationships>
     <Item>
       <parent>vehshare</parent>
-      <child>ags_vehshare</child>
+      <child>pol_vehshare</child>
     </Item>
     <Item>
-      <parent>ags_vehshare</parent>
+      <parent>pol_vehshare</parent>
       <child>amarokpm</child>
     </Item>
   </txdRelationships>

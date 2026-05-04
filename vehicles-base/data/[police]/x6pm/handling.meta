@@ -2,7 +2,7 @@
 <CHandlingDataMgr>
   <HandlingData>
     <Item type="CHandlingData">
-      <handlingName>AGShiluxarmored</handlingName>
+      <handlingName>hiluxarmored</handlingName>
       <fMass value="5400.0" />
       <fInitialDragCoeff value="1.0" />
       <fPercentSubmerged value="85.0" />
