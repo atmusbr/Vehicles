@@ -2,6 +2,121 @@
 <CVehicleModelInfoVariation>
   <variationData>
     <Item>
+      <modelName>amarokpm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            12
+            12
+            12
+            12
+            12
+            12
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>5435362_amarokpm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="171920211441811613"/>
+    </Item>
+    <Item>
+      <modelName>b412pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+          12
+          12
+          12
+          12
+	        12
+	        12
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>0_default_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities>
+          <Item>
+            <Name>Police guv plate</Name>
+            <Value value="100"/>
+          </Item>
+        </Probabilities>
+      </plateProbabilities>
+      <lightSettings value="0"/>
+      <sirenSettings value="0"/>
+    </Item>
+    <Item>
+      <modelName>md500pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+          12
+          12
+          12
+          12
+	        12
+	        12
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>0_default_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities>
+          <Item>
+            <Name>Police guv plate</Name>
+            <Value value="100"/>
+          </Item>
+        </Probabilities>
+      </plateProbabilities>
+      <lightSettings value="0"/>
+      <sirenSettings value="0"/>
+    </Item>
+    <Item>
       <modelName>gtr17</modelName>
       <colors>
         <Item>
@@ -3498,6 +3613,534 @@
       </plateProbabilities>
       <lightSettings value="0"/>
       <sirenSettings value="0"/>
+    </Item>
+    <Item>
+      <modelName>printhp</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            136
+            0
+          </indices>
+          <liveries>
+            <Item value="true"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>985753_printhp_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities/>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17155631657"/>
+    </Item>
+    <Item>
+      <modelName>quaivhp</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            136
+            0
+          </indices>
+          <liveries>
+            <Item value="true"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>654643_quaivhp_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities/>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17155631657"/>
+    </Item>
+    <Item>
+      <modelName>quattropm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            4
+            0
+            0
+            0
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>1719131613_m5pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="1719131613"/>
+    </Item>
+    <Item>
+      <modelName>teslapm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            5
+            0
+            0
+            0
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>1719131613_m5pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="1719131613"/>
+    </Item>
+    <Item>
+      <modelName>tigerpm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            12
+            12
+            12
+            12
+            12
+            12		
+          </indices>
+          <liveries>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>213966_tigerpm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities>
+          <Item>
+            <Name>Standard White</Name>
+            <Value value="0"/>
+          </Item>
+          <Item>
+            <Name>White Plate 2</Name>
+            <Value value="0"/>
+          </Item>
+        </Probabilities>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="7770222393"/>
+    </Item>
+    <Item>
+      <modelName>tundrapm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            12
+            12
+            12
+            12
+            12
+            12
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>83442122_tundrapm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="171920211441811613"/>
+    </Item>
+    <Item>
+      <modelName>x6pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            4
+            0
+            0
+            0
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>17191613_x6pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17191613"/>
+    </Item>
+    <Item>
+      <modelName>bello4hp</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            136
+            0
+          </indices>
+          <liveries>
+            <Item value="true"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>766758_bello4hp_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities/>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17155631657"/>
+    </Item>
+    <Item>
+      <modelName>bem6hp</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            136
+            0
+          </indices>
+          <liveries>
+            <Item value="true"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>6764323_bem6hp_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities/>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17155631657"/>
+    </Item>
+    <Item>
+      <modelName>cb650pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            12
+            12
+            12
+            12
+            12
+            12		
+          </indices>
+          <liveries>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>3535621_cb650pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities>
+          <Item>
+            <Name>Standard White</Name>
+            <Value value="0"/>
+          </Item>
+          <Item>
+            <Name>White Plate 2</Name>
+            <Value value="0"/>
+          </Item>
+        </Probabilities>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="7770222393"/>
+    </Item>
+    <Item>
+      <modelName>deserthp</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+						0
+						0
+						136
+						0
+					</indices>
+          <liveries>
+            <Item value="true"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>0_default_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Probabilities/>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="1312345"/>
+    </Item>
+    <Item>
+      <modelName>gt86pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            4
+            0
+            0
+            0
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>622351_gt86pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17191613"/>
+    </Item>
+    <Item>
+      <modelName>insurgentpm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            12
+            12
+            12
+            12
+            12
+            12
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>65421_insurgentpm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="171920211441811613"/>
+    </Item>
+    <Item>
+      <modelName>lc500pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            4
+            0
+            0
+            0
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>64532_lc500pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="17191613"/>
+    </Item>
+    <Item>
+      <modelName>m5pm</modelName>
+      <colors>
+        <Item>
+          <indices content="char_array">
+            0
+            0
+            4
+            0
+            0
+            0
+          </indices>
+          <liveries>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+            <Item value="false"/>
+          </liveries>
+        </Item>
+      </colors>
+      <kits>
+        <Item>1719131613_m5pm_modkit</Item>
+      </kits>
+      <windowsWithExposedEdges/>
+      <plateProbabilities>
+        <Item>
+          <Name>Police guv plate</Name>
+          <Value value="100"/>
+        </Item>
+      </plateProbabilities>
+      <lightSettings value="1719131613"/>
+      <sirenSettings value="1719131613"/>
     </Item>
   </variationData>
 </CVehicleModelInfoVariation>
