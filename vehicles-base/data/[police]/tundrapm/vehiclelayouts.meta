@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <CVehicleMetadataMgr>
-<VehicleCoverBoundOffsetInfos />
-<VehicleSeatInfos> 
+  <VehicleCoverBoundOffsetInfos />
+  <VehicleSeatInfos>
     <!-- COMEÇO VEHICLE SEAT INFOS tundrapm -->
     <Item type="CVehicleSeatInfo">
       <Name>SEAT_tundrapm_FRONT_LEFT</Name>
@@ -60,17 +60,17 @@
       <HairScale value="0.000000" />
       <ShuffleLink2 />
     </Item>
-    <!-- FINAL VEHICLE SEAT INFOS tundrapm PM -->      
-</VehicleSeatInfos> 
-<VehicleSeatAnimInfos>
-    <!-- COMEÇO SEAT ANIM INFOS tundrapm PM-->    
+    <!-- FINAL VEHICLE SEAT INFOS tundrapm PM -->
+  </VehicleSeatInfos>
+  <VehicleSeatAnimInfos>
+    <!-- COMEÇO SEAT ANIM INFOS tundrapm PM-->
     <Item type="CVehicleSeatAnimInfo">
       <Name>SEAT_ANIM_tundrapm_FRONT_LEFT</Name>
       <DriveByInfo ref="DRIVEBY_STANDARD_FRONT_LEFT" />
       <InsideClipSetMap ref="INSIDE_CLIPSET_MAP_STD_FRONT_LEFT" />
       <PanicClipSet>clipset@veh@std@ds@idle_panic</PanicClipSet>
       <AgitatedClipSet>clipset@veh@std@ds@idle_agitated</AgitatedClipSet>
-	  <DuckedClipSet>clipset@veh@std@ds@idle_duck</DuckedClipSet>
+      <DuckedClipSet>clipset@veh@std@ds@idle_duck</DuckedClipSet>
       <LowLODIdleAnim>STD_CAR_FRONT_DS_IDLE</LowLODIdleAnim>
       <SeatAmbientContext>IN_CAR_STANDARD</SeatAmbientContext>
       <InVehicleMoveNetwork>VEHICLE_DEFAULT</InVehicleMoveNetwork>
@@ -86,11 +86,12 @@
       <InsideClipSetMap ref="INSIDE_CLIPSET_MAP_STD_FRONT_RIGHT" />
       <PanicClipSet>clipset@veh@std@ps@idle_panic</PanicClipSet>
       <AgitatedClipSet />
-	  <DuckedClipSet>clipset@veh@std@ps@idle_duck</DuckedClipSet>
+      <DuckedClipSet>clipset@veh@std@ps@idle_duck</DuckedClipSet>
       <LowLODIdleAnim>STD_CAR_FRONT_PS_IDLE</LowLODIdleAnim>
       <SeatAmbientContext>IN_CAR_STANDARD</SeatAmbientContext>
       <InVehicleMoveNetwork>VEHICLE_DEFAULT</InVehicleMoveNetwork>
-      <SeatAnimFlags>UseStandardInVehicleAnims HasPanicAnims UseCloseDoorBlendAnims PreventShuffleJack</SeatAnimFlags>
+      <SeatAnimFlags>UseStandardInVehicleAnims HasPanicAnims UseCloseDoorBlendAnims
+        PreventShuffleJack</SeatAnimFlags>
       <SteeringSmoothing value="0.100000" />
       <ExitToAimInfoName>STANDARD</ExitToAimInfoName>
       <MaleGestureClipSetId>ANIM_GROUP_GESTURE_M_CAR_STD_PS</MaleGestureClipSetId>
@@ -103,7 +104,7 @@
       <PanicClipSet />
       <AgitatedClipSet />
       <DuckedClipSet>clipset@veh@std@rds@idle_duck</DuckedClipSet>
-	  <LowLODIdleAnim>STD_CAR_REAR_DS_IDLE</LowLODIdleAnim>
+      <LowLODIdleAnim>STD_CAR_REAR_DS_IDLE</LowLODIdleAnim>
       <SeatAmbientContext />
       <InVehicleMoveNetwork>VEHICLE_DEFAULT</InVehicleMoveNetwork>
       <SeatAnimFlags>UseStandardInVehicleAnims HasPanicAnims</SeatAnimFlags>
@@ -119,7 +120,7 @@
       <PanicClipSet>clipset@veh@std@rps@idle_panic</PanicClipSet>
       <AgitatedClipSet />
       <DuckedClipSet>clipset@veh@std@rps@idle_duck</DuckedClipSet>
-	  <LowLODIdleAnim>STD_CAR_REAR_PS_IDLE</LowLODIdleAnim>
+      <LowLODIdleAnim>STD_CAR_REAR_PS_IDLE</LowLODIdleAnim>
       <SeatAmbientContext />
       <InVehicleMoveNetwork>VEHICLE_DEFAULT</InVehicleMoveNetwork>
       <SeatAnimFlags>WeaponAttachedToLeftHand UseStandardInVehicleAnims HasPanicAnims</SeatAnimFlags>
@@ -134,11 +135,13 @@
       <InsideClipSetMap ref="INSIDE_CLIPSET_MAP_BODHI_REAR_LEFT" />
       <PanicClipSet />
       <AgitatedClipSet />
-	  <DuckedClipSet />
+      <DuckedClipSet />
       <LowLODIdleAnim>BODHI_RDS_IDLE</LowLODIdleAnim>
       <SeatAmbientContext />
       <InVehicleMoveNetwork>VEHICLE_DEFAULT</InVehicleMoveNetwork>
-      <SeatAnimFlags>CanDetachViaRagdoll UseStandardInVehicleAnims PreventShuffleJack RagdollWhenVehicleUpsideDown SimulateBumpiness WarpIntoSeatIfStoodOnIt RagdollAtExtremeVehicleOrientation</SeatAnimFlags>
+      <SeatAnimFlags>CanDetachViaRagdoll UseStandardInVehicleAnims PreventShuffleJack
+        RagdollWhenVehicleUpsideDown SimulateBumpiness WarpIntoSeatIfStoodOnIt
+        RagdollAtExtremeVehicleOrientation</SeatAnimFlags>
       <SteeringSmoothing value="0.100000" />
       <ExitToAimInfoName />
       <MaleGestureClipSetId />
@@ -150,19 +153,21 @@
       <InsideClipSetMap ref="INSIDE_CLIPSET_MAP_BODHI_REAR_RIGHT" />
       <PanicClipSet />
       <AgitatedClipSet />
-	  <DuckedClipSet />
+      <DuckedClipSet />
       <LowLODIdleAnim>BODHI_RPS_IDLE</LowLODIdleAnim>
       <SeatAmbientContext />
       <InVehicleMoveNetwork>VEHICLE_DEFAULT</InVehicleMoveNetwork>
-      <SeatAnimFlags>CanDetachViaRagdoll UseStandardInVehicleAnims PreventShuffleJack RagdollWhenVehicleUpsideDown SimulateBumpiness WarpIntoSeatIfStoodOnIt RagdollAtExtremeVehicleOrientation</SeatAnimFlags>
+      <SeatAnimFlags>CanDetachViaRagdoll UseStandardInVehicleAnims PreventShuffleJack
+        RagdollWhenVehicleUpsideDown SimulateBumpiness WarpIntoSeatIfStoodOnIt
+        RagdollAtExtremeVehicleOrientation</SeatAnimFlags>
       <SteeringSmoothing value="0.100000" />
       <ExitToAimInfoName />
       <MaleGestureClipSetId />
       <FemaleGestureClipSetId />
     </Item>
-    <!-- FINAL SEAT ANIM INFOS tundrapm PM-->    
-</VehicleSeatAnimInfos>
-<VehicleEntryPointInfos>
+    <!-- FINAL SEAT ANIM INFOS tundrapm PM-->
+  </VehicleSeatAnimInfos>
+  <VehicleEntryPointInfos>
     <!-- COMEÇO ENTRY POINT tundrapm PM -->
     <Item type="CVehicleEntryPointInfo">
       <Name>ENTRY_POINT_tundrapm_FRONT_LEFT</Name>
@@ -259,8 +264,8 @@
       <BreakoutTestPoint>POINT_TYPE_MAX</BreakoutTestPoint>
     </Item>
     <!-- FINAL ENTRY POINT tundrapm PM -->
-</VehicleEntryPointInfos>
-<VehicleEntryPointAnimInfos>
+  </VehicleEntryPointInfos>
+  <VehicleEntryPointAnimInfos>
     <!-- COMEÇO ENTRY POINT INFOS tundrapm PM -->
     <Item type="CVehicleEntryPointAnimInfo">
       <Name>ENTRY_POINT_ANIM_tundrapm_FRONT_LEFT</Name>
@@ -278,9 +283,10 @@
       <OpenDoorHeadingChange value="1.570000" />
       <EntryHeadingChange value="-1.570000" />
       <ExtraZForWaterEntry value="0.000000" />
-      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims FixUpMoverToEntryPointOnExit UseGetUpAfterJack JackVariationsIncludeGetIn HasCombatEntry</EntryPointFlags>
+      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims
+        FixUpMoverToEntryPointOnExit UseGetUpAfterJack JackVariationsIncludeGetIn HasCombatEntry</EntryPointFlags>
       <EntryAnimVariations ref="ENTRY_ANIM_VARIATIONS_STANDARD_FRONT_LEFT" />
-	  <NMJumpFromVehicleTuningSet>SLOWTRUCK</NMJumpFromVehicleTuningSet>
+      <NMJumpFromVehicleTuningSet>SLOWTRUCK</NMJumpFromVehicleTuningSet>
     </Item>
     <Item type="CVehicleEntryPointAnimInfo">
       <Name>ENTRY_POINT_ANIM_tundrapm_FRONT_RIGHT</Name>
@@ -298,7 +304,8 @@
       <OpenDoorHeadingChange value="-1.570000" />
       <EntryHeadingChange value="1.570000" />
       <ExtraZForWaterEntry value="0.000000" />
-      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims FixUpMoverToEntryPointOnExit UseGetUpAfterJack JackVariationsIncludeGetIn HasCombatEntry</EntryPointFlags>
+      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims
+        FixUpMoverToEntryPointOnExit UseGetUpAfterJack JackVariationsIncludeGetIn HasCombatEntry</EntryPointFlags>
       <EntryAnimVariations ref="ENTRY_ANIM_VARIATIONS_STANDARD_FRONT_RIGHT" />
     </Item>
     <Item type="CVehicleEntryPointAnimInfo">
@@ -317,7 +324,8 @@
       <OpenDoorHeadingChange value="1.570000" />
       <EntryHeadingChange value="-1.570000" />
       <ExtraZForWaterEntry value="0.000000" />
-      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims UseGetUpAfterJack</EntryPointFlags>
+      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims
+        UseGetUpAfterJack</EntryPointFlags>
       <EntryAnimVariations ref="ENTRY_ANIM_VARIATIONS_STANDARD_REAR_LEFT" />
     </Item>
     <Item type="CVehicleEntryPointAnimInfo">
@@ -336,7 +344,8 @@
       <OpenDoorHeadingChange value="-1.570000" />
       <EntryHeadingChange value="1.570000" />
       <ExtraZForWaterEntry value="0.000000" />
-      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims UseGetUpAfterJack</EntryPointFlags>
+      <EntryPointFlags>JackIncludesGetIn UsesNoDoorTransitionForExit UseOpenDoorBlendAnims
+        UseGetUpAfterJack</EntryPointFlags>
       <EntryAnimVariations ref="ENTRY_ANIM_VARIATIONS_STANDARD_REAR_RIGHT" />
     </Item>
     <Item type="CVehicleEntryPointAnimInfo">
@@ -355,7 +364,8 @@
       <OpenDoorHeadingChange value="0.000000" />
       <EntryHeadingChange value="0.000000" />
       <ExtraZForWaterEntry value="0.000000" />
-      <EntryPointFlags>JackIncludesGetIn UseGetUpAfterJack JackVariationsIncludeGetIn DeadJackIncludesGetIn</EntryPointFlags>
+      <EntryPointFlags>JackIncludesGetIn UseGetUpAfterJack JackVariationsIncludeGetIn
+        DeadJackIncludesGetIn</EntryPointFlags>
       <EntryAnimVariations ref="NULL" />
     </Item>
     <Item type="CVehicleEntryPointAnimInfo">
@@ -374,12 +384,13 @@
       <OpenDoorHeadingChange value="0.000000" />
       <EntryHeadingChange value="0.000000" />
       <ExtraZForWaterEntry value="0.000000" />
-      <EntryPointFlags>JackIncludesGetIn UseGetUpAfterJack JackVariationsIncludeGetIn DeadJackIncludesGetIn</EntryPointFlags>
+      <EntryPointFlags>JackIncludesGetIn UseGetUpAfterJack JackVariationsIncludeGetIn
+        DeadJackIncludesGetIn</EntryPointFlags>
       <EntryAnimVariations ref="NULL" />
     </Item>
-    <!-- FINAL ENTRY POINT INFOS tundrapm PM --> 
-</VehicleEntryPointAnimInfos>
-<VehicleLayoutInfos>
+    <!-- FINAL ENTRY POINT INFOS tundrapm PM -->
+  </VehicleEntryPointAnimInfos>
+  <VehicleLayoutInfos>
     <!-- COMEÇO VEHICLE LAYOUT INFOS tundrapm PM -->
     <Item type="CVehicleLayoutInfo">
       <Name>LAYOUT_tundrapm</Name>
@@ -439,22 +450,22 @@
       <BicycleInfo ref="NULL" />
       <HandsUpClipSetId>busted_vehicle_std</HandsUpClipSetId>
       <SteeringWheelOffset x="0.000000" y="0.350000" z="0.320000" />
-	  <MaxXAcceleration value="4.00000" />
-	  <BodyLeanXApproachSpeed value="5.00000" />
-	  <BodyLeanXSmallDelta value="0.30000" />
-	  <FirstPersonAdditiveIdleClipSets>
+      <MaxXAcceleration value="4.00000" />
+      <BodyLeanXApproachSpeed value="5.00000" />
+      <BodyLeanXSmallDelta value="0.30000" />
+      <FirstPersonAdditiveIdleClipSets>
         <Item>clipset@veh@std@ds@idle_a</Item>
-		<Item>clipset@veh@std@ds@idle_b</Item>
-		<Item>clipset@veh@std@ds@idle_c</Item>
-		<Item>clipset@veh@std@ds@idle_d</Item>
-		<Item>clipset@veh@std@ds@idle_e</Item>
-	  </FirstPersonAdditiveIdleClipSets>
-	  <FirstPersonRoadRageClipSets>
+        <Item>clipset@veh@std@ds@idle_b</Item>
+        <Item>clipset@veh@std@ds@idle_c</Item>
+        <Item>clipset@veh@std@ds@idle_d</Item>
+        <Item>clipset@veh@std@ds@idle_e</Item>
+      </FirstPersonAdditiveIdleClipSets>
+      <FirstPersonRoadRageClipSets>
         <Item>clipset@veh@std@ds@hit_wheel@idle_a</Item>
-		<Item>clipset@veh@std@ds@hit_wheel@idle_b</Item>
-		<Item>clipset@veh@std@ds@hit_wheel@idle_c</Item>
-	  </FirstPersonRoadRageClipSets>
+        <Item>clipset@veh@std@ds@hit_wheel@idle_b</Item>
+        <Item>clipset@veh@std@ds@hit_wheel@idle_c</Item>
+      </FirstPersonRoadRageClipSets>
     </Item>
     <!-- FINAL VEHICLE LAYOUT INFOS tundrapm PM -->
-</VehicleLayoutInfos>
+  </VehicleLayoutInfos>
 </CVehicleMetadataMgr>

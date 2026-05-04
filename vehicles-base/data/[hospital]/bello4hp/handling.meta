@@ -2,8 +2,8 @@
 
 <CHandlingDataMgr>
   <HandlingData>
-<Item type="CHandlingData">
-	  <handlingName>bello4hp</handlingName>
+    <Item type="CHandlingData">
+      <handlingName>bello4hp</handlingName>
       <fMass value="6500.000000" />
       <fInitialDragCoeff value="9.000000" />
       <fPercentSubmerged value="75.000000" />
@@ -96,37 +96,37 @@
             <Item />
           </uWeaponHash>
           <WeaponSeats content="int_array">
-            0 
-            0 
-            0 
+            0
+            0
+            0
           </WeaponSeats>
           <fTurretSpeed content="float_array">
-            3.000000	
-            0.000000	
+            3.000000
+            0.000000
           </fTurretSpeed>
           <fTurretPitchMin content="float_array">
-            -0.400000	
-            0.000000	
+            -0.400000
+            0.000000
           </fTurretPitchMin>
           <fTurretPitchMax content="float_array">
-            0.707000	
-            0.000000	
+            0.707000
+            0.000000
           </fTurretPitchMax>
           <fTurretCamPitchMin content="float_array">
-            -0.500000	
-            0.000000	
+            -0.500000
+            0.000000
           </fTurretCamPitchMin>
           <fTurretCamPitchMax content="float_array">
-            0.000000	
-            0.000000	
+            0.000000
+            0.000000
           </fTurretCamPitchMax>
           <fBulletVelocityForGravity content="float_array">
-            25.000000	
-            0.000000	
+            25.000000
+            0.000000
           </fBulletVelocityForGravity>
           <fTurretPitchForwardMin content="float_array">
-            -0.080000	
-            0.000000	
+            -0.080000
+            0.000000
           </fTurretPitchForwardMin>
           <fUvAnimationMult value="0.000000" />
           <fMiscGadgetVar value="0.000000" />

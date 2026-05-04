@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CVehicleModelInfo__InitDataList>
-	<residentTxd>vehshare</residentTxd>
-	<residentAnims />
-	<InitDatas>
-	 <Item>
+  <residentTxd>vehshare</residentTxd>
+  <residentAnims />
+  <InitDatas>
+    <Item>
       <modelName>amarokpm</modelName>
       <txdName>amarokpm</txdName>
       <handlingId>amarokpm</handlingId>
@@ -81,10 +81,12 @@
       <frequency value="100" />
       <swankness>SWANKNESS_1</swankness>
       <maxNum value="999" />
-      <flags>FLAG_HAS_NO_ROOF FLAG_DONT_SPAWN_IN_CARGEN FLAG_LAW_ENFORCEMENT FLAG_ALLOW_HATS_NO_ROOF FLAG_NO_HEAVY_BRAKE_ANIMATION FLAG_HAS_LIVERY FLAG_LAW_ENFORCEMENT FLAG_DONT_SPAWN_IN_CARGEN FLAG_IS_OFFROAD_VEHICLE FLAG_HAS_INTERIOR_EXTRAS FLAG_REPORT_CRIME_IF_STANDING_ON</flags>
+      <flags>FLAG_HAS_NO_ROOF FLAG_DONT_SPAWN_IN_CARGEN FLAG_LAW_ENFORCEMENT FLAG_ALLOW_HATS_NO_ROOF
+        FLAG_NO_HEAVY_BRAKE_ANIMATION FLAG_HAS_LIVERY FLAG_LAW_ENFORCEMENT FLAG_DONT_SPAWN_IN_CARGEN
+        FLAG_IS_OFFROAD_VEHICLE FLAG_HAS_INTERIOR_EXTRAS FLAG_REPORT_CRIME_IF_STANDING_ON</flags>
       <type>VEHICLE_TYPE_CAR</type>
       <plateType>VPT_FRONT_AND_BACK_PLATES</plateType>
-	  <dashboardType>VDT_TRUCKDIGI</dashboardType>
+      <dashboardType>VDT_TRUCKDIGI</dashboardType>
       <vehicleClass>VC_EMERGENCY</vehicleClass>
       <wheelType>VWT_SUV</wheelType>
       <trailers />
@@ -126,7 +128,7 @@
         <Item>VAN_BODHI_REAR_RIGHT</Item>
       </firstPersonDrivebyData>
     </Item>
-	</InitDatas>
+  </InitDatas>
   <txdRelationships>
     <Item>
       <parent>vehshare</parent>

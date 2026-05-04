@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CVehicleModelInfoVariation>
-	<variationData>
-	<Item>
+  <variationData>
+    <Item>
       <modelName>b412pm</modelName>
       <colors>
         <Item>
           <indices content="char_array">
-          12
-          12
-          12
-          12
-	        12
-	        12
+            12
+            12
+            12
+            12
+            12
+            12
           </indices>
           <liveries>
             <Item value="false" />
@@ -28,17 +28,17 @@
       <kits>
         <Item>0_default_modkit</Item>
       </kits>
-      <windowsWithExposedEdges/>
+      <windowsWithExposedEdges />
       <plateProbabilities>
         <Probabilities>
           <Item>
             <Name>Police guv plate</Name>
-            <Value value="100"/>
+            <Value value="100" />
           </Item>
         </Probabilities>
       </plateProbabilities>
-      <lightSettings value="0"/>
+      <lightSettings value="0" />
       <sirenSettings value="0" />
     </Item>
-	</variationData>
+  </variationData>
 </CVehicleModelInfoVariation>

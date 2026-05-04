@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CHandlingDataMgr>
-  <HandlingData>
-	<Item type="CHandlingData">
+	<HandlingData>
+		<Item type="CHandlingData">
 			<handlingName>m5pm</handlingName>
 			<fMass value="2300.0" />
 			<fInitialDragCoeff value="4.0" />
@@ -63,5 +63,5 @@
 				<Item type="NULL" />
 			</SubHandlingData>
 		</Item>
-  </HandlingData>
+	</HandlingData>
 </CHandlingDataMgr>

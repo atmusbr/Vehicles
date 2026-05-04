@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <CHandlingDataMgr>
-  <HandlingData>
+	<HandlingData>
 		<Item type="CHandlingData">
 			<handlingName>tigerpm</handlingName>
 			<fMass value="190.000000" />
@@ -28,18 +28,18 @@
 			<fCamberStiffnesss value="0.000000" />
 			<fTractionBiasFront value="0.4250000" />
 			<fTractionLossMult value="0.00000" />
-      <fSuspensionForce value="7.5" />
-      <fSuspensionCompDamp value="1.9" />
-      <fSuspensionReboundDamp value="2.9" />
-      <fSuspensionUpperLimit value="0.09" />
-      <fSuspensionLowerLimit value="-0.08" />
-      <fSuspensionRaise value="0.0" />
-      <fSuspensionBiasFront value="0.5" />
-      <fAntiRollBarForce value="0.0" />
-      <fAntiRollBarBiasFront value="0.0" />
-      <fRollCentreHeightFront value="0.1" />
-      <fRollCentreHeightRear value="0.14" />
-      <fCollisionDamageMult value="0.4" />
+			<fSuspensionForce value="7.5" />
+			<fSuspensionCompDamp value="1.9" />
+			<fSuspensionReboundDamp value="2.9" />
+			<fSuspensionUpperLimit value="0.09" />
+			<fSuspensionLowerLimit value="-0.08" />
+			<fSuspensionRaise value="0.0" />
+			<fSuspensionBiasFront value="0.5" />
+			<fAntiRollBarForce value="0.0" />
+			<fAntiRollBarBiasFront value="0.0" />
+			<fRollCentreHeightFront value="0.1" />
+			<fRollCentreHeightRear value="0.14" />
+			<fCollisionDamageMult value="0.4" />
 			<fWeaponDamageMult value="0.900000" />
 			<fDeformationDamageMult value="0.700000" />
 			<fEngineDamageMult value="1.000000" />
@@ -80,5 +80,5 @@
 				<Item type="NULL" />
 			</SubHandlingData>
 		</Item>
-  </HandlingData>
+	</HandlingData>
 </CHandlingDataMgr>

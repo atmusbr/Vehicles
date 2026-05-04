@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CVehicleMetadataMgr>
   <VehicleLayoutInfos>
-     <Item type="CVehicleLayoutInfo">
+    <Item type="CVehicleLayoutInfo">
       <Name>LAYOUT_md500pm</Name>
       <Seats>
-       <Item>
+        <Item>
           <SeatInfo ref="SEAT_STANDARD_FRONT_LEFT" />
           <SeatAnimInfo ref="SEAT_ANIM_HELI_FRONT_LEFT" />
         </Item>
@@ -20,7 +20,7 @@
           <SeatInfo ref="SEAT_HELI_SVOL_REAR_RIGHT" />
           <SeatAnimInfo ref="SEAT_ANIM_HELI_SVOL_REAR_RIGHT" />
         </Item>
-		<Item>
+        <Item>
           <SeatInfo ref="SEAT_SWAT_VAN_EXTRA_LEFT_1" />
           <SeatAnimInfo ref="SEAT_ANIM_SWAT_VAN_SIDE_LEFT" />
         </Item>
@@ -54,7 +54,7 @@
           <EntryPointInfo ref="ENTRY_POINT_HELI_SVOL_REAR_RIGHT" />
           <EntryPointAnimInfo ref="ENTRY_POINT_ANIM_HELI_SVOL_REAR_RIGHT" />
         </Item>
-		<Item>
+        <Item>
           <EntryPointInfo ref="ENTRY_POINT_VAN_SIDE_LEFT_1" />
           <EntryPointAnimInfo ref="ENTRY_POINT_ANIM_VAN_SIDE_LEFT" />
         </Item>
@@ -72,5 +72,5 @@
         </Item>
       </EntryPoints>
     </Item>
-  </VehicleLayoutInfos>	
+  </VehicleLayoutInfos>
 </CVehicleMetadataMgr>

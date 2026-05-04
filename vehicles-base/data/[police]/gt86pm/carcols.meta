@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<CVehicleModelInfoVarGlobal>    
+<CVehicleModelInfoVarGlobal>
   <Kits>
     <Item>
       <kitName>622351_gt86pm_modkit</kitName>
@@ -394,7 +394,7 @@
   </Kits>
   <Lights>
     <Item>
-      <id value="177" />	
+      <id value="177" />
       <indicator>
         <intensity value="0.375000" />
         <falloffMax value="2.500000" />
@@ -525,5 +525,5 @@
       </reversingLightCorona>
       <name>gt86pm</name>
     </Item>
-   </Lights>
+  </Lights>
 </CVehicleModelInfoVarGlobal>
