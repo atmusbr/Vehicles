@@ -5,7 +5,7 @@
   <Sirens>
     <Item>
       <id value="2025555" />
-      <name>AGSsiren</name>
+      <name>siren</name>
       <timeMultiplier value="1.00000000" />
       <lightFalloffMax value="70.00000000" />
       <lightFalloffExponent value="10.00000000" />

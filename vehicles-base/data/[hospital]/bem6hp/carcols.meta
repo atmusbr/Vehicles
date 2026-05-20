@@ -2,8 +2,8 @@
 <CVehicleModelInfoVarGlobal>
 	<Kits>
 		<Item>
-			<kitName>6764323_bem6hp_modkit</kitName>
-			<id value="6764323" />
+			<kitName>0_default_modkit</kitName>
+			<id value="0" />
 			<kitType>MKT_SPECIAL</kitType>
 			<visibleMods>
 				<Item>

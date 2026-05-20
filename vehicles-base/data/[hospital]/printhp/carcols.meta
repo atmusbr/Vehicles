@@ -2,8 +2,8 @@
 <CVehicleModelInfoVarGlobal>
 	<Kits>
 		<Item>
-			<kitName>985753_printhp_modkit</kitName>
-			<id value="985753" />
+			<kitName>0_default_modkit</kitName>
+			<id value="0" />
 			<kitType>MKT_SPECIAL</kitType>
 			<visibleMods>
 				<Item>

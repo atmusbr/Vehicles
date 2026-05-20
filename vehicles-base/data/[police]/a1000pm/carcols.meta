@@ -2,7 +2,7 @@
  <CVehicleModelInfoVarGlobal> 
   <Kits>
     <Item>
-      <kitName>213966_AGStigerpm_modkit</kitName>
+      <kitName>213966_tigerpm_modkit</kitName>
       <id value="213966"/>
       <kitType>MKT_STANDARD</kitType>
       <visibleMods>
@@ -504,7 +504,7 @@
   <Sirens>
 	<Item>
       <id value="2025551"/>
-      <name>AGSsirenbike</name>
+      <name>sirenbike</name>
       <timeMultiplier value="1.00000000"/>
       <lightFalloffMax value="100.00000000"/>
       <lightFalloffExponent value="100.00000000"/>
