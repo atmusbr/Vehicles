@@ -40,9 +40,9 @@ data_file "AUDIO_GAMEDATA" "audioconfig/ta103ninjah2r_game.dat"
 data_file "AUDIO_SOUNDDATA" "audioconfig/ta103ninjah2r_sounds.dat"
 data_file "AUDIO_WAVEPACK" "sfx/dlc_ta103ninjah2r"
 
-data_file 'AUDIO_GAMEDATA' 'audioconfig/s63b44_game.dat'
-data_file 'AUDIO_SOUNDDATA' 'audioconfig/s63b44_sounds.dat'
-data_file 'AUDIO_WAVEPACK' 'sfx/dlc_s63b44'
+data_file "AUDIO_GAMEDATA" "audioconfig/s63b44_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/s63b44_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_s63b44"
 
 data_file "AUDIO_GAMEDATA" "audioconfig/aq02coyotef150_game.dat"
 data_file "AUDIO_SOUNDDATA" "audioconfig/aq02coyotef150_sounds.dat"
@@ -64,3 +64,29 @@ data_file "AUDIO_GAMEDATA" "audioconfig/lfasound_game.dat"
 data_file "AUDIO_SOUNDDATA" "audioconfig/lfasound_sounds.dat"
 data_file "AUDIO_WAVEPACK" "sfx/dlc_lfasound"
 
+data_file "HANDLING_FILE" "data/**/handling.meta"
+data_file "VEHICLE_LAYOUTS_FILE" "data/**/vehiclelayouts.meta"
+data_file "VEHICLE_METADATA_FILE" "data/**/vehicles.meta"
+data_file "CARCOLS_FILE" "data/**/carcols.meta"
+data_file "VEHICLE_VARIATION_FILE" "data/**/carvariations.meta"
+
+data_file "AUDIO_GAMEDATA" "audioconfig/aq32hond16z6_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/aq32hond16z6_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_aq32hond16z6"
+
+data_file "AUDIO_GAMEDATA" "audioconfig/kc26golft_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/kc26golft_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_kc26golft"
+
+data_file "AUDIO_SYNTHDATA" "audioconfig/kc149i6cum_amp.dat"
+data_file "AUDIO_GAMEDATA" "audioconfig/kc149i6cum_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/kc149i6cum_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_kc149i6cum"
+
+data_file "AUDIO_GAMEDATA" "audioconfig/strar4c_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/strar4c_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_strar4c"
+
+data_file "AUDIO_GAMEDATA" "audioconfig/vwflat4_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/vwflat4_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_vwflat4"
