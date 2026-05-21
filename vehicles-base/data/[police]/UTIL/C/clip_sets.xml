@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<fwClipSetManager>
+  <clipSets>
+    <Item type="fwClipSet" key="veh@driveby@whmods@terceiro_right_ps_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@driveby@whmods@terceiro_right_ps_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@driveby@whmods@carona_right_ps_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@driveby@whmods@carona_right_ps_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@driveby@whmods@quarto_left_ds_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@driveby@whmods@quarto_left_ds_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+	
+	
+    <Item type="fwClipSet" key="veh@as350@whmods@rps_04@base">
+      <fallbackId />
+      <clipDictionaryName>veh@as350@whmods@rps_04@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@drivebyheli@whmods_04@rear_ps_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@drivebyheli@whmods_04@rear_ps_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+    <Item type="fwClipSet" key="veh@as350@whmods@rps_03@base">
+      <fallbackId />
+      <clipDictionaryName>veh@as350@whmods@rps_03@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@drivebyheli@whmods_03@rear_ds_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@drivebyheli@whmods_03@rear_ds_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+    <Item type="fwClipSet" key="veh@as350@whmods@rds_02@base">
+      <fallbackId />
+      <clipDictionaryName>veh@as350@whmods@rds_02@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@drivebyheli@whmods_02@rear_ds_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@drivebyheli@whmods_02@rear_ds_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+    <Item type="fwClipSet" key="veh@as350@whmods@rds_01@base">
+      <fallbackId />
+      <clipDictionaryName>veh@as350@whmods@rds_01@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@drivebyheli@whmods_01@rear_ds_2h">
+      <fallbackId />
+      <clipDictionaryName>veh@drivebyheli@whmods_01@rear_ds_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+	
+	
+    <Item type="fwClipSet" key="veh@bike@whmods@rear@base">
+      <fallbackId />
+      <clipDictionaryName>veh@bike@whmods@rear@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebytiger@whmods@moto_rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebytiger@whmods@moto_rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+	
+	
+    <Item type="fwClipSet" key="veh@whmods@deitado@base">
+      <fallbackId />
+      <clipDictionaryName>veh@whmods@deitado@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+	
+	
+    <Item type="fwClipSet" key="veh@gaiola@whmods@rps_01@base">
+      <fallbackId />
+      <clipDictionaryName>veh@gaiola@whmods@rps_01@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@gaiola2@whmods@rps_01@base">
+      <fallbackId />
+      <clipDictionaryName>veh@gaiola2@whmods@rps_01@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@gaiola3@whmods@rps_01@base">
+      <fallbackId />
+      <clipDictionaryName>veh@gaiola3@whmods@rps_01@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebygaiola@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebygaiola@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebygaiola2@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebygaiola2@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebygaiola3@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebygaiola3@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@duck_sentado_gaiola">
+      <fallbackId />
+      <clipDictionaryName>anim@duck_sentado_gaiola</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@duck_sentado_gaiola2">
+      <fallbackId />
+      <clipDictionaryName>anim@duck_sentado_gaiola2</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@duck_sentado_gaiola3">
+      <fallbackId />
+      <clipDictionaryName>anim@duck_sentado_gaiola3</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@sentado_gaiola@whmods@rps@base">
+      <fallbackId />
+      <clipDictionaryName>veh@sentado_gaiola@whmods@rps@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@sentado_gaiola2@whmods@rps@base">
+      <fallbackId />
+      <clipDictionaryName>veh@sentado_gaiola2@whmods@rps@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@sentado_gaiola3@whmods@rps@base">
+      <fallbackId />
+      <clipDictionaryName>veh@sentado_gaiola3@whmods@rps@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebysentado@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebysentado@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebysentado2@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebysentado2@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@sentado_com_mala@whmods@rps@base">
+      <fallbackId />
+      <clipDictionaryName>veh@sentado_com_mala@whmods@rps@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebycom_mala@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebycom_mala@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+	
+	
+	
+    <Item type="fwClipSet" key="veh@huey@whmods@rds_01@base">
+      <fallbackId />
+      <clipDictionaryName>veh@huey@whmods@rds_01@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@huey@whmods@rds_02@base">
+      <fallbackId />
+      <clipDictionaryName>veh@huey@whmods@rds_02@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@huey@whmods@rds_03@base">
+      <fallbackId />
+      <clipDictionaryName>veh@huey@whmods@rds_03@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="veh@huey@whmods@rps_04@base">
+      <fallbackId />
+      <clipDictionaryName>veh@huey@whmods@rps_04@base</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+    <Item type="fwClipSet" key="anim@veh@drivebyhuey@whmods@rb_2h">
+      <fallbackId />
+      <clipDictionaryName>anim@veh@drivebyhuey@whmods@rb_2h</clipDictionaryName>
+      <clipItems />
+      <moveNetworkFlags />
+    </Item>
+  </clipSets>
+  <clipDictionaryMetadatas>
+	<Item key="veh@driveby@whmods@terceiro_right_ps_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@driveby@whmods@carona_right_ps_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@driveby@whmods@quarto_left_ds_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@driveby@whmods@quarto_left_ds_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	
+	
+	<Item key="veh@as350@whmods@rps_04@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@drivebyheli@whmods_04@rear_ps_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	<Item key="veh@as350@whmods@rps_03@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@drivebyheli@whmods_03@rear_ds_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	<Item key="veh@as350@whmods@rds_02@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@drivebyheli@whmods_02@rear_ds_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	<Item key="veh@as350@whmods@rds_01@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@drivebyheli@whmods_01@rear_ds_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	
+	
+	<Item key="veh@bike@whmods@rear@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebytiger@whmods@moto_rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	
+	
+	<Item key="veh@whmods@deitado@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	
+	
+	<Item key="veh@gaiola@whmods@rps_01@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@gaiola2@whmods@rps_01@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@gaiola3@whmods@rps_01@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebygaiola@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebygaiola2@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebygaiola3@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@duck_sentado_gaiola">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@duck_sentado_gaiola2">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@duck_sentado_gaiola3">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@sentado_gaiola@whmods@rps@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@sentado_gaiola2@whmods@rps@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@sentado_gaiola3@whmods@rps@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebysentado@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebysentado2@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@sentado_com_mala@whmods@rps@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebycom_mala@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	
+	
+	
+	<Item key="veh@huey@whmods@rds_01@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@huey@whmods@rds_02@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@huey@whmods@rds_03@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="veh@huey@whmods@rps_04@base">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	<Item key="anim@veh@drivebyhuey@whmods@rb_2h">
+      <streamingPolicy>SP_STREAMING</streamingPolicy>
+      <memoryGroup>MG_Vehicle</memoryGroup>
+      <streamingPriority>SP_Medium</streamingPriority>
+    </Item>
+	</clipDictionaryMetadatas>
+</fwClipSetManager>
+
+
+
+
+
+
+
+
