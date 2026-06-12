@@ -64,12 +64,6 @@ data_file "AUDIO_GAMEDATA" "audioconfig/lfasound_game.dat"
 data_file "AUDIO_SOUNDDATA" "audioconfig/lfasound_sounds.dat"
 data_file "AUDIO_WAVEPACK" "sfx/dlc_lfasound"
 
-data_file "HANDLING_FILE" "data/**/handling.meta"
-data_file "VEHICLE_LAYOUTS_FILE" "data/**/vehiclelayouts.meta"
-data_file "VEHICLE_METADATA_FILE" "data/**/vehicles.meta"
-data_file "CARCOLS_FILE" "data/**/carcols.meta"
-data_file "VEHICLE_VARIATION_FILE" "data/**/carvariations.meta"
-
 data_file "AUDIO_GAMEDATA" "audioconfig/aq32hond16z6_game.dat"
 data_file "AUDIO_SOUNDDATA" "audioconfig/aq32hond16z6_sounds.dat"
 data_file "AUDIO_WAVEPACK" "sfx/dlc_aq32hond16z6"
