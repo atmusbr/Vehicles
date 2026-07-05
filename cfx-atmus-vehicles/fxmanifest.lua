@@ -89,3 +89,8 @@ data_file "AUDIO_SYNTHDATA" "audioconfig/camls3v8_amp.dat"
 data_file "AUDIO_GAMEDATA" "audioconfig/camls3v8_game.dat"
 data_file "AUDIO_SOUNDDATA" "audioconfig/camls3v8_sounds.dat"
 data_file "AUDIO_WAVEPACK" "sfx/dlc_camls3v8"
+
+data_file "AUDIO_SYNTHDATA" "audioconfig/a80ffeng_amp.dat"
+data_file "AUDIO_GAMEDATA" "audioconfig/a80ffeng_game.dat"
+data_file "AUDIO_SOUNDDATA" "audioconfig/a80ffeng_sounds.dat"
+data_file "AUDIO_WAVEPACK" "sfx/dlc_a80ffeng"

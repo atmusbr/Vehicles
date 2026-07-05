@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CVehicleModelInfoVarGlobal>
+  <Kits>
+    <Item>
+      <kitName>9998123374821312412_baby35r_modkit</kitName>
+      <id value="9998123374821312412" />
+      <kitType>MKT_SPECIAL</kitType>
+      <visibleMods />
+      <Item>
+        <modelName>baby35r_hdl</modelName>
+        <modShopLabel>baby35r_hdl</modShopLabel>
+        <turnOffBones>
+          <Item>misc_e</Item>
+        </turnOffBones>
+        <type>VMT_CHASSIS3</type>
+        <bone>chassis</bone>
+        <collisionBone>chassis</collisionBone>
+        <cameraPos>VMCP_DEFAULT</cameraPos>
+        <audioApply value="1.000000" />
+        <weight value="20" />
+        <turnOffExtra value="false" />
+        <disableBonnetCamera value="false" />
+        <allowBonnetSlide value="true" />
+      </Item>
+
+      <modelName>baby35r_ff1</modelName>
+      <modShopLabel>baby35r_ff1</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_c</Item>
+      </turnOffBones>
+      <type>VMT_CHASSIS</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_ff2</modelName>
+      <modShopLabel>baby35r_ff2</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_c</Item>
+      </turnOffBones>
+      <type>VMT_CHASSIS</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_dif1</modelName>
+      <modShopLabel>baby35r_dif1</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+      </turnOffBones>
+      <type>VMT_WING_L</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_dif2</modelName>
+      <modShopLabel>baby35r_dif2</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+      </turnOffBones>
+      <type>VMT_WING_L</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rf1</modelName>
+      <modShopLabel>baby35r_rf1</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_d</Item>
+      </turnOffBones>
+      <type>VMT_WING_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rf2</modelName>
+      <modShopLabel>baby35r_rf2</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_d</Item>
+      </turnOffBones>
+      <type>VMT_WING_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rbp1</modelName>
+      <modShopLabel>baby35r_rbp1</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>bumper_r</Item>
+      </turnOffBones>
+      <type>VMT_BUMPER_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rbp2</modelName>
+      <modShopLabel>baby35r_rbp2</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>bumper_r</Item>
+      </turnOffBones>
+      <type>VMT_BUMPER_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rbp3</modelName>
+      <modShopLabel>baby35r_rbp3</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>bumper_r</Item>
+      </turnOffBones>
+      <type>VMT_BUMPER_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rbp4</modelName>
+      <modShopLabel>baby35r_rbp4</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>bumper_r</Item>
+      </turnOffBones>
+      <type>VMT_BUMPER_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rbp5</modelName>
+      <modShopLabel>baby35r_rbp5</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>bumper_r</Item>
+      </turnOffBones>
+      <type>VMT_BUMPER_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_rbp6</modelName>
+      <modShopLabel>baby35r_rbp6</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>bumper_r</Item>
+      </turnOffBones>
+      <type>VMT_BUMPER_R</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_sk1</modelName>
+      <modShopLabel>baby35r_sk1</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_b</Item>
+      </turnOffBones>
+      <type>VMT_SKIRT</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_sk2</modelName>
+      <modShopLabel>baby35r_sk2</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_b</Item>
+      </turnOffBones>
+      <type>VMT_SKIRT</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_sk3</modelName>
+      <modShopLabel>baby35r_sk3</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_b</Item>
+      </turnOffBones>
+      <type>VMT_SKIRT</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_sk4</modelName>
+      <modShopLabel>baby35r_sk4</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_b</Item>
+      </turnOffBones>
+      <type>VMT_SKIRT</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_sk5</modelName>
+      <modShopLabel>baby35r_sk5</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_b</Item>
+      </turnOffBones>
+      <type>VMT_SKIRT</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl1</modelName>
+      <modShopLabel>baby35r_spl1</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl2</modelName>
+      <modShopLabel>baby35r_spl2</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+        <Item>boot</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>chassis</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl3</modelName>
+      <modShopLabel>baby35r_spl3</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl4</modelName>
+      <modShopLabel>baby35r_spl4</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl5</modelName>
+      <modShopLabel>baby35r_spl5</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl6</modelName>
+      <modShopLabel>baby35r_spl6</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl7</modelName>
+      <modShopLabel>baby35r_spl7</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl8</modelName>
+      <modShopLabel>baby35r_spl8</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+    <Item>
+      <modelName>baby35r_spl9</modelName>
+      <modShopLabel>baby35r_spl9</modShopLabel>
+      <linkedModels />
+      <turnOffBones>
+        <Item>misc_a</Item>
+      </turnOffBones>
+      <type>VMT_SPOILER</type>
+      <bone>boot</bone>
+      <collisionBone>chassis</collisionBone>
+      <cameraPos>VMCP_DEFAULT</cameraPos>
+      <audioApply value="1.000000" />
+      <weight value="0" />
+      <turnOffExtra value="false" />
+      <disableBonnetCamera value="false" />
+      <allowBonnetSlide value="true" />
+    </Item>
+  </Kits>
+  <Lights>
+    <Item>
+      <id value="999" />
+      <indicator>
+        <intensity value="0.375000" />
+        <falloffMax value="2.500000" />
+        <falloffExponent value="8.000000" />
+        <innerConeAngle value="30.000000" />
+        <outerConeAngle value="80.000000" />
+        <emmissiveBoost value="false" />
+        <color value="0xFFFF8000" />
+      </indicator>
+      <rearIndicatorCorona>
+        <size value="0.000000" />
+        <size_far value="0.000000" />
+        <intensity value="0.000000" />
+        <intensity_far value="0.000000" />
+        <color value="0x00000000" />
+        <numCoronas value="1" />
+        <distBetweenCoronas value="128" />
+        <distBetweenCoronas_far value="255" />
+        <xRotation value="0.000000" />
+        <yRotation value="0.000000" />
+        <zRotation value="0.000000" />
+        <zBias value="0.250000" />
+        <pullCoronaIn value="false" />
+      </rearIndicatorCorona>
+      <frontIndicatorCorona>
+        <size value="0.000000" />
+        <size_far value="0.000000" />
+        <intensity value="0.000000" />
+        <intensity_far value="0.000000" />
+        <color value="0x00000000" />
+        <numCoronas value="1" />
+        <distBetweenCoronas value="128" />
+        <distBetweenCoronas_far value="255" />
+        <xRotation value="0.000000" />
+        <yRotation value="0.000000" />
+        <zRotation value="0.000000" />
+        <zBias value="0.250000" />
+        <pullCoronaIn value="false" />
+      </frontIndicatorCorona>
+      <tailLight>
+        <intensity value="0.250000" />
+        <falloffMax value="4.000000" />
+        <falloffExponent value="16.000000" />
+        <innerConeAngle value="45.000000" />
+        <outerConeAngle value="90.000000" />
+        <emmissiveBoost value="false" />
+        <color value="0xFFFF0000" />
+      </tailLight>
+      <tailLightCorona>
+        <size value="0.900000" />
+        <size_far value="5.300000" />
+        <intensity value="4.000000" />
+        <intensity_far value="1.000000" />
+        <color value="0xFFFF0E05" />
+        <numCoronas value="0" />
+        <distBetweenCoronas value="22" />
+        <distBetweenCoronas_far value="255" />
+        <xRotation value="0.000000" />
+        <yRotation value="0.000000" />
+        <zRotation value="0.000000" />
+        <zBias value="0.000000" />
+        <pullCoronaIn value="false" />
+      </tailLightCorona>
+      <tailLightMiddleCorona>
+        <size value="0.100000" />
+        <size_far value="0.500000" />
+        <intensity value="0.100000" />
+        <intensity_far value="0.200000" />
+        <color value="0x88FF0000" />
+        <numCoronas value="0" />
+        <distBetweenCoronas value="65" />
+        <distBetweenCoronas_far value="25" />
+        <xRotation value="0.000000" />
+        <yRotation value="0.000000" />
+        <zRotation value="0.000000" />
+        <zBias value="0.000000" />
+        <pullCoronaIn value="false" />
+      </tailLightMiddleCorona>
+      <headLight>
+        <intensity value="1.000000" />
+        <falloffMax value="35.000000" />
+        <falloffExponent value="16.000000" />
+        <innerConeAngle value="0.000000" />
+        <outerConeAngle value="60.209999" />
+        <emmissiveBoost value="false" />
+        <color value="0xFFFFFFCC" />
+        <textureName>VehicleLight_car_oldsquare</textureName>
+        <mirrorTexture value="true" />
+      </headLight>
+      <headLightCorona>
+        <size value="0.080000" />
+        <size_far value="1.000000" />
+        <intensity value="5.000000" />
+        <intensity_far value="1.000000" />
+        <color value="0xFFFFFFFF" />
+        <numCoronas value="0" />
+        <distBetweenCoronas value="1" />
+        <distBetweenCoronas_far value="255" />
+        <xRotation value="0.000000" />
+        <yRotation value="0.000000" />
+        <zRotation value="0.000000" />
+        <zBias value="0.000000" />
+        <pullCoronaIn value="false" />
+      </headLightCorona>
+      <reversingLight>
+        <intensity value="0.500000" />
+        <falloffMax value="4.000000" />
+        <falloffExponent value="32.000000" />
+        <innerConeAngle value="45.000000" />
+        <outerConeAngle value="90.000000" />
+        <emmissiveBoost value="false" />
+        <color value="0xFFFFFFFF" />
+      </reversingLight>
+      <reversingLightCorona>
+        <size value="0.800000" />
+        <size_far value="2.000000" />
+        <intensity value="1.500000" />
+        <intensity_far value="1.000000" />
+        <color value="0x00F7F7F7" />
+        <numCoronas value="0" />
+        <distBetweenCoronas value="128" />
+        <distBetweenCoronas_far value="255" />
+        <xRotation value="0.000000" />
+        <yRotation value="0.000000" />
+        <zRotation value="0.000000" />
+        <zBias value="0.250000" />
+        <pullCoronaIn value="false" />
+      </reversingLightCorona>
+      <name>gxbaby35r</name>
+    </Item>
+  </Lights>
+  <Wheels>
+    <Item> <!-- VWT_SPORT -->
+      <Item> <!-- Amg Rims by cyberdynesystems -->
+        <wheelName>whe_gx1</wheelName>
+        <wheelVariation />
+        <modShopLabel>whe_gx1</modShopLabel>
+        <rimRadius value="0.348500" />
+        <rear value="false" />
+      </Item>
+      <Item>
+        <wheelName>whe_gx2</wheelName>
+        <wheelVariation />
+        <modShopLabel>whe_gx2</modShopLabel>
+        <rimRadius value="0.348500" />
+        <rear value="false" />
+      </Item>
+    </Item>
+    <Item> <!-- VWT_MUSCLE -->
+      <!-- index -->
+    </Item>
+    <Item> <!-- VWT_LOWRIDER -->
+      <!-- index -->
+    </Item>
+    <Item> <!-- VWT_SUV -->
+      <!-- index -->
+    </Item>
+    <Item> <!-- VWT_OFFROAD -->
+      <!-- index -->
+    </Item>
+    <Item> <!-- VWT_TUNER -->
+      <!-- index -->
+    </Item>
+    <Item /> <!-- VWT_BIKE -->
+    <Item> <!-- VWT_HIEND -->
+      <!-- index -->
+    </Item>
+    <Item /> <!-- VWT_SUPERMOD1 -->
+    <Item /> <!-- VWT_SUPERMOD2 -->
+    <Item />
+  </Wheels>
+</CVehicleModelInfoVarGlobal>
